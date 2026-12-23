@@ -1,0 +1,1 @@
+/mnt/c/Users/ChiesTop/dotfiles/wsl/nvim/plugin/smart-splits.lua
