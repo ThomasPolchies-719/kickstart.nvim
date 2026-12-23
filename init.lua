@@ -14,8 +14,9 @@ do
   vim.g.maplocalleader = ' '
   
   -- Use the Python 3.15 venv for Neovim's Python provider
-  vim.g.python3_host_prog = vim.fn.expand '~/.venvs/nvim/bin/python'
-
+  if vim.fn.has 'win32' == 0 then
+    vim.g.python3_host_prog = vim.fn.expand '~/.venvs/nvim/bin/python'
+  end
   -- Set to true if you have a Nerd Font installed and selected in the terminal
   vim.g.have_nerd_font = false
 
